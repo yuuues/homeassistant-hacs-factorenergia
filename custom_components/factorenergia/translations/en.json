@@ -1,0 +1,23 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Factor Energia",
+        "description": "Introduce tus credenciales y, si procede, un token de reCAPTCHA",
+        "data": {
+          "username": "Usuario (email)",
+          "password": "Contraseña",
+          "marca": "Marca (FCT por defecto)",
+          "recaptcha_token": "Token reCAPTCHA (opcional)",
+          "verify_ssl": "Verificar SSL",
+          "update_interval": "Intervalo de actualización (s)"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Autenticación inválida",
+      "cannot_connect": "No se pudo conectar",
+      "unknown": "Error desconocido"
+    }
+  }
+}

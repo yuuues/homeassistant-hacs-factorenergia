@@ -1,0 +1,18 @@
+download_invoice:
+  name: Download invoice
+  description: Descarga una factura en base al nombre de archivo devuelto por la API.
+  fields:
+    entry_id:
+      name: Config Entry
+      description: ID de la configuración de Factor Energia.
+      required: true
+      example: "abc123"
+      selector:
+        text:
+    pdf_name:
+      name: Nombre de PDF
+      description: Nombre del PDF (campo PDF en la respuesta de facturas, ej. "Factura_XXXX.PDF").
+      required: true
+      example: "Factura_GFN2100106038.PDF"
+      selector:
+        text:

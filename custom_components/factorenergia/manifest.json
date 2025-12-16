@@ -1,0 +1,13 @@
+{
+  "domain": "factorenergia",
+  "name": "Factor Energia",
+  "version": "0.1.0",
+  "documentation": "https://github.com/",
+  "issue_tracker": "https://github.com/",
+  "requirements": [
+    "aiohttp>=3.9.0"
+  ],
+  "config_flow": true,
+  "codeowners": ["@unknown"],
+  "iot_class": "cloud_polling"
+}
